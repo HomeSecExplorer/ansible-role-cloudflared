@@ -2,7 +2,7 @@
 # Role control switches
 hsecd_install: true           # Set to true to install cloudflared if not already present.
 hsecd_uninstall: false        # Set to true to uninstall cloudflared and remove related files/services.
-hsecd_update: true            # Set to true to run cloudflared update (only applies to git installation method).
+hsecd_update: false           # Set to true to run cloudflared update (only applies to git installation method).
 hsecd_auto_update: false      # Set to true to enable automatic daily updates via cron (only applies if hsecd_install_method is 'git'), set to false to deactivate
 hsecd_configure: true         # Set to true to create systemd unit and config files for cloudflared.
 hsecd_os_check: true          # Check if the OS is supported before continuing. (Role support - not official Cloudflare support)
@@ -17,7 +17,7 @@ hsecd_install_method: 'git'
 # GitHub release tag
 # - 'latest' = install the latest release
 # - e.g. '2025.0.1' = install specific version
-hsecd_git_tag: 'latest'
+hsecd_git_tag: '2026.1.2'
 
 
 # Automatically assign ports per service

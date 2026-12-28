@@ -12,6 +12,21 @@
 
 ## Description
 
+> [!WARNING]
+> **Deprecated.**
+>
+> Cloudflare removed `cloudflared proxy-dns` in version `2026.2.0` due to
+> security concerns in the underlying DNS library. This role depends on that
+> command and pins `cloudflared` to `2026.1.2` for existing users who need
+> time to migrate. Use this release only as a temporary migration aid.
+>
+> Before retiring the proxy, point Pi-hole or any other DNS client that
+> depends on it at a replacement upstream and verify that DNS resolution
+> works. If you previously enabled automatic updates, remove the old
+> `/etc/cron.d/cloudflared-updater` job so it cannot override the pin.
+>
+> [Cloudflare announcement](https://developers.cloudflare.com/changelog/post/2025-11-11-cloudflared-proxy-dns/)
+
 This role installs and configures [cloudflared](https://developers.cloudflare.com/cloudflared/) as a DNS-over-HTTPS (DoH) proxy service.
 
 It supports both installation via Debian package repository or GitHub release (default). The role is ideal for use with [Pi-hole](https://pi-hole.net/) or alongside the [`HomeSecExplorer.pihole`](hhttps://github.com/HomeSecExplorer/ansible-role-pihole) role for enhanced privacy and DNS filtering.
